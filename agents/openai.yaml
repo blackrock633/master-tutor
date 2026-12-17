@@ -1,0 +1,4 @@
+interface:
+  display_name: "Master Tutor"
+  short_description: "Learn and practice any subject with guided feedback"
+  default_prompt: "Use $master-tutor to assess where I am and coach me through the next step in a subject or skill I want to learn."
